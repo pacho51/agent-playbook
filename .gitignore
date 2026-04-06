@@ -1,0 +1,37 @@
+# Node / Python / General
+node_modules/
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.env.local
+.env.*.local
+*.log
+dist/
+build/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+*.egg-info/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Personal local notes (not for sharing)
+*.local.md
+
+# Secrets
+*.pem
+*.key
+secrets/
+credentials/
